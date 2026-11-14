@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "router": "lark-dispatch",
+  "scope": "user-only",
+  "availability": "readable-skill-file-at-runtime",
+  "resolution_order": [
+    "explicit-project-owner",
+    "session-path",
+    "catalog-paths"
+  ],
+  "missing_dependency": "report-unavailable-no-install-or-silent-substitution",
+  "ownership": "dependencies-remain-with-existing-manager",
+  "discovery_is_recommendation_not_configuration": true,
+  "members": [
+    {
+      "name": "lark-approval",
+      "paths": [
+        "~/.agents/skills/lark-approval/SKILL.md",
+        "~/.codex/skills/lark-approval/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-apps",
+      "paths": [
+        "~/.agents/skills/lark-apps/SKILL.md",
+        "~/.codex/skills/lark-apps/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-attendance",
+      "paths": [
+        "~/.agents/skills/lark-attendance/SKILL.md",
+        "~/.codex/skills/lark-attendance/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-base",
+      "paths": [
+        "~/.agents/skills/lark-base/SKILL.md",
+        "~/.codex/skills/lark-base/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-calendar",
+      "paths": [
+        "~/.agents/skills/lark-calendar/SKILL.md",
+        "~/.codex/skills/lark-calendar/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-contact",
+      "paths": [
+        "~/.agents/skills/lark-contact/SKILL.md",
+        "~/.codex/skills/lark-contact/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-doc",
+      "paths": [
+        "~/.agents/skills/lark-doc/SKILL.md",
+        "~/.codex/skills/lark-doc/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-drive",
+      "paths": [
+        "~/.agents/skills/lark-drive/SKILL.md",
+        "~/.codex/skills/lark-drive/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-event",
+      "paths": [
+        "~/.agents/skills/lark-event/SKILL.md",
+        "~/.codex/skills/lark-event/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-im",
+      "paths": [
+        "~/.agents/skills/lark-im/SKILL.md",
+        "~/.codex/skills/lark-im/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-mail",
+      "paths": [
+        "~/.agents/skills/lark-mail/SKILL.md",
+        "~/.codex/skills/lark-mail/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-markdown",
+      "paths": [
+        "~/.agents/skills/lark-markdown/SKILL.md",
+        "~/.codex/skills/lark-markdown/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-meeting",
+      "paths": [
+        "~/.agents/skills/lark-meeting/SKILL.md",
+        "~/.codex/skills/lark-meeting/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-minutes",
+      "paths": [
+        "~/.agents/skills/lark-minutes/SKILL.md",
+        "~/.codex/skills/lark-minutes/SKILL.md"
+      ],
+      "role": "explicit-compatibility",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-note",
+      "paths": [
+        "~/.agents/skills/lark-note/SKILL.md",
+        "~/.codex/skills/lark-note/SKILL.md"
+      ],
+      "role": "explicit-compatibility",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-okr",
+      "paths": [
+        "~/.agents/skills/lark-okr/SKILL.md",
+        "~/.codex/skills/lark-okr/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-openapi-explorer",
+      "paths": [
+        "~/.agents/skills/lark-openapi-explorer/SKILL.md",
+        "~/.codex/skills/lark-openapi-explorer/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-pretty-doc",
+      "paths": [
+        "~/.agents/skills/lark-pretty-doc/SKILL.md",
+        "~/.codex/skills/lark-pretty-doc/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": null,
+      "source_status": "not-verified-by-this-catalog"
+    },
+    {
+      "name": "lark-shared",
+      "paths": [
+        "~/.agents/skills/lark-shared/SKILL.md",
+        "~/.codex/skills/lark-shared/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-sheets",
+      "paths": [
+        "~/.agents/skills/lark-sheets/SKILL.md",
+        "~/.codex/skills/lark-sheets/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-skill-maker",
+      "paths": [
+        "~/.agents/skills/lark-skill-maker/SKILL.md",
+        "~/.codex/skills/lark-skill-maker/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-slides",
+      "paths": [
+        "~/.agents/skills/lark-slides/SKILL.md",
+        "~/.codex/skills/lark-slides/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-task",
+      "paths": [
+        "~/.agents/skills/lark-task/SKILL.md",
+        "~/.codex/skills/lark-task/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-vc",
+      "paths": [
+        "~/.agents/skills/lark-vc/SKILL.md",
+        "~/.codex/skills/lark-vc/SKILL.md"
+      ],
+      "role": "explicit-compatibility",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-vc-agent",
+      "paths": [
+        "~/.agents/skills/lark-vc-agent/SKILL.md",
+        "~/.codex/skills/lark-vc-agent/SKILL.md"
+      ],
+      "role": "explicit-compatibility",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-whiteboard",
+      "paths": [
+        "~/.agents/skills/lark-whiteboard/SKILL.md",
+        "~/.codex/skills/lark-whiteboard/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-wiki",
+      "paths": [
+        "~/.agents/skills/lark-wiki/SKILL.md",
+        "~/.codex/skills/lark-wiki/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-workflow-meeting-summary",
+      "paths": [
+        "~/.agents/skills/lark-workflow-meeting-summary/SKILL.md",
+        "~/.codex/skills/lark-workflow-meeting-summary/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "lark-workflow-standup-report",
+      "paths": [
+        "~/.agents/skills/lark-workflow-standup-report/SKILL.md",
+        "~/.codex/skills/lark-workflow-standup-report/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "well-known",
+        "url": "https://open.feishu.cn/lark-cli/skills/regular",
+        "evidence": "installed skill lock"
+      }
+    }
+  ]
+}

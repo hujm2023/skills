@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "router": "diagram-dispatch",
+  "scope": "user-only",
+  "availability": "readable-skill-file-at-runtime",
+  "resolution_order": [
+    "explicit-project-owner",
+    "session-path",
+    "catalog-paths"
+  ],
+  "missing_dependency": "report-unavailable-no-install-or-silent-substitution",
+  "ownership": "dependencies-remain-with-existing-manager",
+  "discovery_is_recommendation_not_configuration": true,
+  "members": [
+    {
+      "name": "c4-architecture",
+      "paths": [
+        "~/.agents/skills/c4-architecture/SKILL.md",
+        "~/.codex/skills/c4-architecture/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/softaworks/agent-toolkit.git",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "pretty-mermaid",
+      "paths": [
+        "~/.agents/skills/pretty-mermaid/SKILL.md",
+        "~/.codex/skills/pretty-mermaid/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": null,
+      "source_status": "not-verified-by-this-catalog"
+    },
+    {
+      "name": "show-me",
+      "paths": [
+        "~/.agents/skills/show-me/SKILL.md",
+        "~/.codex/skills/show-me/SKILL.md"
+      ],
+      "role": "independent-and-routed",
+      "discovery": "independent",
+      "source": null,
+      "source_status": "not-verified-by-this-catalog"
+    },
+    {
+      "name": "design-lark-chart",
+      "paths": [
+        "~/.agents/skills/design-lark-chart/SKILL.md",
+        "~/.codex/skills/design-lark-chart/SKILL.md"
+      ],
+      "role": "platform-specialist",
+      "discovery": "independent",
+      "source": null,
+      "source_status": "not-verified-by-this-catalog"
+    },
+    {
+      "name": "feishu-whiteboard-pro",
+      "paths": [
+        "~/.agents/skills/feishu-whiteboard-pro/SKILL.md",
+        "~/.codex/skills/feishu-whiteboard-pro/SKILL.md"
+      ],
+      "role": "platform-specialist",
+      "discovery": "independent",
+      "source": null,
+      "source_status": "not-verified-by-this-catalog"
+    }
+  ],
+  "unavailable_routes": [
+    {
+      "name": "visual-docs",
+      "route": "legacy SVG to Lark JSON to PNG",
+      "reason": "conversion pipeline not provided or verified by this router"
+    }
+  ]
+}

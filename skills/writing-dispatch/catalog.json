@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "router": "writing-dispatch",
+  "scope": "user-only",
+  "availability": "readable-skill-file-at-runtime",
+  "resolution_order": [
+    "explicit-project-owner",
+    "session-path",
+    "catalog-paths"
+  ],
+  "missing_dependency": "report-unavailable-no-install-or-silent-substitution",
+  "ownership": "dependencies-remain-with-existing-manager",
+  "discovery_is_recommendation_not_configuration": true,
+  "members": [
+    {
+      "name": "hjm-doc-writing",
+      "paths": [
+        "~/.agents/skills/hjm-doc-writing/SKILL.md",
+        "~/.codex/skills/hjm-doc-writing/SKILL.md"
+      ],
+      "role": "default-owner",
+      "discovery": "router-only",
+      "source": null,
+      "source_status": "not-verified-by-this-catalog"
+    },
+    {
+      "name": "humanizer-zh",
+      "paths": [
+        "~/.agents/skills/humanizer-zh/SKILL.md",
+        "~/.codex/skills/humanizer-zh/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/op7418/Humanizer-zh.git",
+        "evidence": "installed skill lock"
+      }
+    },
+    {
+      "name": "technical-docs-craft",
+      "paths": [
+        "~/.agents/skills/technical-docs-craft/SKILL.md",
+        "~/.codex/skills/technical-docs-craft/SKILL.md"
+      ],
+      "role": "explicit-or-reference",
+      "discovery": "router-only",
+      "source": null,
+      "source_status": "not-verified-by-this-catalog"
+    },
+    {
+      "name": "technical-docs-methodology",
+      "paths": [
+        "~/.agents/skills/technical-docs-methodology/SKILL.md",
+        "~/.codex/skills/technical-docs-methodology/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": null,
+      "source_status": "not-verified-by-this-catalog"
+    },
+    {
+      "name": "technical-explanation-doc-writer",
+      "paths": [
+        "~/.agents/skills/technical-explanation-doc-writer/SKILL.md",
+        "~/.codex/skills/technical-explanation-doc-writer/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": null,
+      "source_status": "not-verified-by-this-catalog"
+    }
+  ]
+}

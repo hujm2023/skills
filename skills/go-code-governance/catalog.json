@@ -1,0 +1,752 @@
+{
+  "schema_version": 1,
+  "router": "go-code-governance",
+  "scope": "user-only",
+  "availability": "readable-skill-file-at-runtime",
+  "resolution_order": [
+    "explicit-project-owner",
+    "session-path",
+    "catalog-paths"
+  ],
+  "missing_dependency": "report-unavailable-no-install-or-silent-substitution",
+  "ownership": "dependencies-remain-with-existing-manager",
+  "discovery_is_recommendation_not_configuration": true,
+  "members": [
+    {
+      "name": "golang-benchmark",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-benchmark/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-benchmark/SKILL.md",
+        "~/.agents/skills/golang-benchmark/SKILL.md",
+        "~/.codex/skills/golang-benchmark/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-cli",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-cli/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-cli/SKILL.md",
+        "~/.agents/skills/golang-cli/SKILL.md",
+        "~/.codex/skills/golang-cli/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-code-style",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-code-style/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-code-style/SKILL.md",
+        "~/.agents/skills/golang-code-style/SKILL.md",
+        "~/.codex/skills/golang-code-style/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-concurrency",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-concurrency/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-concurrency/SKILL.md",
+        "~/.agents/skills/golang-concurrency/SKILL.md",
+        "~/.codex/skills/golang-concurrency/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-context",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-context/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-context/SKILL.md",
+        "~/.agents/skills/golang-context/SKILL.md",
+        "~/.codex/skills/golang-context/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-continuous-integration",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-continuous-integration/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-continuous-integration/SKILL.md",
+        "~/.agents/skills/golang-continuous-integration/SKILL.md",
+        "~/.codex/skills/golang-continuous-integration/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-data-structures",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-data-structures/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-data-structures/SKILL.md",
+        "~/.agents/skills/golang-data-structures/SKILL.md",
+        "~/.codex/skills/golang-data-structures/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-database",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-database/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-database/SKILL.md",
+        "~/.agents/skills/golang-database/SKILL.md",
+        "~/.codex/skills/golang-database/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-dependency-injection",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-dependency-injection/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-dependency-injection/SKILL.md",
+        "~/.agents/skills/golang-dependency-injection/SKILL.md",
+        "~/.codex/skills/golang-dependency-injection/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-dependency-management",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-dependency-management/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-dependency-management/SKILL.md",
+        "~/.agents/skills/golang-dependency-management/SKILL.md",
+        "~/.codex/skills/golang-dependency-management/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-design-patterns",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-design-patterns/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-design-patterns/SKILL.md",
+        "~/.agents/skills/golang-design-patterns/SKILL.md",
+        "~/.codex/skills/golang-design-patterns/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-documentation",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-documentation/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-documentation/SKILL.md",
+        "~/.agents/skills/golang-documentation/SKILL.md",
+        "~/.codex/skills/golang-documentation/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-error-handling",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-error-handling/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-error-handling/SKILL.md",
+        "~/.agents/skills/golang-error-handling/SKILL.md",
+        "~/.codex/skills/golang-error-handling/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-google-wire",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-google-wire/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-google-wire/SKILL.md",
+        "~/.agents/skills/golang-google-wire/SKILL.md",
+        "~/.codex/skills/golang-google-wire/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-gopls",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-gopls/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-gopls/SKILL.md",
+        "~/.agents/skills/golang-gopls/SKILL.md",
+        "~/.codex/skills/golang-gopls/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-graphql",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-graphql/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-graphql/SKILL.md",
+        "~/.agents/skills/golang-graphql/SKILL.md",
+        "~/.codex/skills/golang-graphql/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-grpc",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-grpc/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-grpc/SKILL.md",
+        "~/.agents/skills/golang-grpc/SKILL.md",
+        "~/.codex/skills/golang-grpc/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-how-to",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-how-to/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-how-to/SKILL.md",
+        "~/.agents/skills/golang-how-to/SKILL.md",
+        "~/.codex/skills/golang-how-to/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-lint",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-lint/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-lint/SKILL.md",
+        "~/.agents/skills/golang-lint/SKILL.md",
+        "~/.codex/skills/golang-lint/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-modernize",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-modernize/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-modernize/SKILL.md",
+        "~/.agents/skills/golang-modernize/SKILL.md",
+        "~/.codex/skills/golang-modernize/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-naming",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-naming/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-naming/SKILL.md",
+        "~/.agents/skills/golang-naming/SKILL.md",
+        "~/.codex/skills/golang-naming/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-observability",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-observability/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-observability/SKILL.md",
+        "~/.agents/skills/golang-observability/SKILL.md",
+        "~/.codex/skills/golang-observability/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-performance",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-performance/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-performance/SKILL.md",
+        "~/.agents/skills/golang-performance/SKILL.md",
+        "~/.codex/skills/golang-performance/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-pkg-go-dev",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-pkg-go-dev/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-pkg-go-dev/SKILL.md",
+        "~/.agents/skills/golang-pkg-go-dev/SKILL.md",
+        "~/.codex/skills/golang-pkg-go-dev/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-popular-libraries",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-popular-libraries/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-popular-libraries/SKILL.md",
+        "~/.agents/skills/golang-popular-libraries/SKILL.md",
+        "~/.codex/skills/golang-popular-libraries/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-project-layout",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-project-layout/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-project-layout/SKILL.md",
+        "~/.agents/skills/golang-project-layout/SKILL.md",
+        "~/.codex/skills/golang-project-layout/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-refactoring",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-refactoring/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-refactoring/SKILL.md",
+        "~/.agents/skills/golang-refactoring/SKILL.md",
+        "~/.codex/skills/golang-refactoring/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-safety",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-safety/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-safety/SKILL.md",
+        "~/.agents/skills/golang-safety/SKILL.md",
+        "~/.codex/skills/golang-safety/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-samber-do",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-samber-do/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-samber-do/SKILL.md",
+        "~/.agents/skills/golang-samber-do/SKILL.md",
+        "~/.codex/skills/golang-samber-do/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-samber-hot",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-samber-hot/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-samber-hot/SKILL.md",
+        "~/.agents/skills/golang-samber-hot/SKILL.md",
+        "~/.codex/skills/golang-samber-hot/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-samber-lo",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-samber-lo/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-samber-lo/SKILL.md",
+        "~/.agents/skills/golang-samber-lo/SKILL.md",
+        "~/.codex/skills/golang-samber-lo/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-samber-mo",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-samber-mo/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-samber-mo/SKILL.md",
+        "~/.agents/skills/golang-samber-mo/SKILL.md",
+        "~/.codex/skills/golang-samber-mo/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-samber-oops",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-samber-oops/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-samber-oops/SKILL.md",
+        "~/.agents/skills/golang-samber-oops/SKILL.md",
+        "~/.codex/skills/golang-samber-oops/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-samber-ro",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-samber-ro/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-samber-ro/SKILL.md",
+        "~/.agents/skills/golang-samber-ro/SKILL.md",
+        "~/.codex/skills/golang-samber-ro/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-samber-slog",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-samber-slog/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-samber-slog/SKILL.md",
+        "~/.agents/skills/golang-samber-slog/SKILL.md",
+        "~/.codex/skills/golang-samber-slog/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-security",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-security/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-security/SKILL.md",
+        "~/.agents/skills/golang-security/SKILL.md",
+        "~/.codex/skills/golang-security/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-spf13-cobra",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-spf13-cobra/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-spf13-cobra/SKILL.md",
+        "~/.agents/skills/golang-spf13-cobra/SKILL.md",
+        "~/.codex/skills/golang-spf13-cobra/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-spf13-viper",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-spf13-viper/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-spf13-viper/SKILL.md",
+        "~/.agents/skills/golang-spf13-viper/SKILL.md",
+        "~/.codex/skills/golang-spf13-viper/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-stay-updated",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-stay-updated/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-stay-updated/SKILL.md",
+        "~/.agents/skills/golang-stay-updated/SKILL.md",
+        "~/.codex/skills/golang-stay-updated/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-stretchr-testify",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-stretchr-testify/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-stretchr-testify/SKILL.md",
+        "~/.agents/skills/golang-stretchr-testify/SKILL.md",
+        "~/.codex/skills/golang-stretchr-testify/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-structs-interfaces",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-structs-interfaces/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-structs-interfaces/SKILL.md",
+        "~/.agents/skills/golang-structs-interfaces/SKILL.md",
+        "~/.codex/skills/golang-structs-interfaces/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-swagger",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-swagger/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-swagger/SKILL.md",
+        "~/.agents/skills/golang-swagger/SKILL.md",
+        "~/.codex/skills/golang-swagger/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-testing",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-testing/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-testing/SKILL.md",
+        "~/.agents/skills/golang-testing/SKILL.md",
+        "~/.codex/skills/golang-testing/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-troubleshooting",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-troubleshooting/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-troubleshooting/SKILL.md",
+        "~/.agents/skills/golang-troubleshooting/SKILL.md",
+        "~/.codex/skills/golang-troubleshooting/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-uber-dig",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-uber-dig/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-uber-dig/SKILL.md",
+        "~/.agents/skills/golang-uber-dig/SKILL.md",
+        "~/.codex/skills/golang-uber-dig/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    },
+    {
+      "name": "golang-uber-fx",
+      "paths": [
+        "~/.agents/skills/cc-skills-golang/skills/golang-uber-fx/SKILL.md",
+        "~/.codex/skills/cc-skills-golang/skills/golang-uber-fx/SKILL.md",
+        "~/.agents/skills/golang-uber-fx/SKILL.md",
+        "~/.codex/skills/golang-uber-fx/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "github",
+        "url": "https://github.com/samber/cc-skills-golang",
+        "evidence": "upstream README in installed bundle"
+      }
+    }
+  ]
+}

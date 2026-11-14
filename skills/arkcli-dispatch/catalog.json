@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "router": "arkcli-dispatch",
+  "scope": "user-only",
+  "availability": "readable-skill-file-at-runtime",
+  "resolution_order": [
+    "explicit-project-owner",
+    "session-path",
+    "catalog-paths"
+  ],
+  "missing_dependency": "report-unavailable-no-install-or-silent-substitution",
+  "ownership": "dependencies-remain-with-existing-manager",
+  "discovery_is_recommendation_not_configuration": true,
+  "members": [
+    {
+      "name": "arkcli-agent",
+      "paths": [
+        "~/.agents/skills/arkcli-agent/SKILL.md",
+        "~/.codex/skills/arkcli-agent/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-api-explorer",
+      "paths": [
+        "~/.agents/skills/arkcli-api-explorer/SKILL.md",
+        "~/.codex/skills/arkcli-api-explorer/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-auth",
+      "paths": [
+        "~/.agents/skills/arkcli-auth/SKILL.md",
+        "~/.codex/skills/arkcli-auth/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-billing",
+      "paths": [
+        "~/.agents/skills/arkcli-billing/SKILL.md",
+        "~/.codex/skills/arkcli-billing/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-chat",
+      "paths": [
+        "~/.agents/skills/arkcli-chat/SKILL.md",
+        "~/.codex/skills/arkcli-chat/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-config",
+      "paths": [
+        "~/.agents/skills/arkcli-config/SKILL.md",
+        "~/.codex/skills/arkcli-config/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-connect",
+      "paths": [
+        "~/.agents/skills/arkcli-connect/SKILL.md",
+        "~/.codex/skills/arkcli-connect/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-custommodel",
+      "paths": [
+        "~/.agents/skills/arkcli-custommodel/SKILL.md",
+        "~/.codex/skills/arkcli-custommodel/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-datasets",
+      "paths": [
+        "~/.agents/skills/arkcli-datasets/SKILL.md",
+        "~/.codex/skills/arkcli-datasets/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-deploy",
+      "paths": [
+        "~/.agents/skills/arkcli-deploy/SKILL.md",
+        "~/.codex/skills/arkcli-deploy/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-docs",
+      "paths": [
+        "~/.agents/skills/arkcli-docs/SKILL.md",
+        "~/.codex/skills/arkcli-docs/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-doctor",
+      "paths": [
+        "~/.agents/skills/arkcli-doctor/SKILL.md",
+        "~/.codex/skills/arkcli-doctor/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-gen",
+      "paths": [
+        "~/.agents/skills/arkcli-gen/SKILL.md",
+        "~/.codex/skills/arkcli-gen/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-helper",
+      "paths": [
+        "~/.agents/skills/arkcli-helper/SKILL.md",
+        "~/.codex/skills/arkcli-helper/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-iam",
+      "paths": [
+        "~/.agents/skills/arkcli-iam/SKILL.md",
+        "~/.codex/skills/arkcli-iam/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-infer-endpoint",
+      "paths": [
+        "~/.agents/skills/arkcli-infer-endpoint/SKILL.md",
+        "~/.codex/skills/arkcli-infer-endpoint/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-models",
+      "paths": [
+        "~/.agents/skills/arkcli-models/SKILL.md",
+        "~/.codex/skills/arkcli-models/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-onboard",
+      "paths": [
+        "~/.agents/skills/arkcli-onboard/SKILL.md",
+        "~/.codex/skills/arkcli-onboard/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-plans",
+      "paths": [
+        "~/.agents/skills/arkcli-plans/SKILL.md",
+        "~/.codex/skills/arkcli-plans/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-pricing",
+      "paths": [
+        "~/.agents/skills/arkcli-pricing/SKILL.md",
+        "~/.codex/skills/arkcli-pricing/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-profile",
+      "paths": [
+        "~/.agents/skills/arkcli-profile/SKILL.md",
+        "~/.codex/skills/arkcli-profile/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-resources",
+      "paths": [
+        "~/.agents/skills/arkcli-resources/SKILL.md",
+        "~/.codex/skills/arkcli-resources/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-shared",
+      "paths": [
+        "~/.agents/skills/arkcli-shared/SKILL.md",
+        "~/.codex/skills/arkcli-shared/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-train-finetune",
+      "paths": [
+        "~/.agents/skills/arkcli-train-finetune/SKILL.md",
+        "~/.codex/skills/arkcli-train-finetune/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-understand",
+      "paths": [
+        "~/.agents/skills/arkcli-understand/SKILL.md",
+        "~/.codex/skills/arkcli-understand/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    },
+    {
+      "name": "arkcli-usage",
+      "paths": [
+        "~/.agents/skills/arkcli-usage/SKILL.md",
+        "~/.codex/skills/arkcli-usage/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": {
+        "kind": "supplier-package",
+        "package": "@byteplus/ark-cli",
+        "url": "https://github.com/byteplus-sdk/ark-cli",
+        "evidence": "installed npm package and ArkCLI ownership manifest"
+      }
+    }
+  ]
+}
