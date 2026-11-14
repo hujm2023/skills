@@ -28,6 +28,16 @@ go.work.sum
 # env file
 .env
 
+# Skillshare runtime files and private operational material
+.metadata.json
+skills/.metadata.json
+config.yaml
+.skillignore.local
+inventory*.json
+backups/
+logs/
+trash/
+
 # Editor/IDE
 # .idea/
 # .vscode/
