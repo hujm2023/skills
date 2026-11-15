@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "router": "hjm-dev-workflow",
+  "scope": "user-only",
+  "members": [
+    {
+      "name": "domain-modeling",
+      "paths": [
+        "~/.agents/skills/hjm-dev-workflow/.members/domain-modeling/INSTRUCTIONS.md",
+        "~/.agents/skills/domain-modeling/SKILL.md",
+        "~/.codex/skills/domain-modeling/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only"
+    },
+    {
+      "name": "grilling",
+      "paths": [
+        "~/.agents/skills/hjm-dev-workflow/.members/grilling/INSTRUCTIONS.md",
+        "~/.agents/skills/grilling/SKILL.md",
+        "~/.codex/skills/grilling/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only"
+    },
+    {
+      "name": "prototype",
+      "paths": [
+        "~/.agents/skills/hjm-dev-workflow/.members/prototype/INSTRUCTIONS.md",
+        "~/.agents/skills/prototype/SKILL.md",
+        "~/.codex/skills/prototype/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only"
+    },
+    {
+      "name": "writing-plans",
+      "paths": [
+        "~/.agents/skills/hjm-dev-workflow/.members/writing-plans/INSTRUCTIONS.md",
+        "~/.agents/skills/writing-plans/SKILL.md",
+        "~/.codex/skills/writing-plans/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only"
+    },
+    {
+      "name": "executing-plans",
+      "paths": [
+        "~/.agents/skills/hjm-dev-workflow/.members/executing-plans/INSTRUCTIONS.md",
+        "~/.agents/skills/executing-plans/SKILL.md",
+        "~/.codex/skills/executing-plans/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only"
+    },
+    {
+      "name": "graphify",
+      "paths": [
+        "~/.agents/skills/hjm-dev-workflow/.members/graphify/INSTRUCTIONS.md",
+        "~/.agents/skills/graphify/SKILL.md",
+        "~/.codex/skills/graphify/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only"
+    }
+  ]
+}

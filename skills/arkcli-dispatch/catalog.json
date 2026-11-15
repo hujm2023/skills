@@ -15,6 +15,7 @@
     {
       "name": "arkcli-agent",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-agent/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-agent/SKILL.md",
         "~/.codex/skills/arkcli-agent/SKILL.md"
       ],
@@ -30,6 +31,7 @@
     {
       "name": "arkcli-api-explorer",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-api-explorer/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-api-explorer/SKILL.md",
         "~/.codex/skills/arkcli-api-explorer/SKILL.md"
       ],
@@ -45,6 +47,7 @@
     {
       "name": "arkcli-auth",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-auth/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-auth/SKILL.md",
         "~/.codex/skills/arkcli-auth/SKILL.md"
       ],
@@ -60,6 +63,7 @@
     {
       "name": "arkcli-billing",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-billing/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-billing/SKILL.md",
         "~/.codex/skills/arkcli-billing/SKILL.md"
       ],
@@ -75,6 +79,7 @@
     {
       "name": "arkcli-chat",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-chat/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-chat/SKILL.md",
         "~/.codex/skills/arkcli-chat/SKILL.md"
       ],
@@ -90,6 +95,7 @@
     {
       "name": "arkcli-config",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-config/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-config/SKILL.md",
         "~/.codex/skills/arkcli-config/SKILL.md"
       ],
@@ -105,6 +111,7 @@
     {
       "name": "arkcli-connect",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-connect/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-connect/SKILL.md",
         "~/.codex/skills/arkcli-connect/SKILL.md"
       ],
@@ -120,6 +127,7 @@
     {
       "name": "arkcli-custommodel",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-custommodel/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-custommodel/SKILL.md",
         "~/.codex/skills/arkcli-custommodel/SKILL.md"
       ],
@@ -135,6 +143,7 @@
     {
       "name": "arkcli-datasets",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-datasets/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-datasets/SKILL.md",
         "~/.codex/skills/arkcli-datasets/SKILL.md"
       ],
@@ -150,6 +159,7 @@
     {
       "name": "arkcli-deploy",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-deploy/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-deploy/SKILL.md",
         "~/.codex/skills/arkcli-deploy/SKILL.md"
       ],
@@ -165,6 +175,7 @@
     {
       "name": "arkcli-docs",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-docs/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-docs/SKILL.md",
         "~/.codex/skills/arkcli-docs/SKILL.md"
       ],
@@ -180,6 +191,7 @@
     {
       "name": "arkcli-doctor",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-doctor/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-doctor/SKILL.md",
         "~/.codex/skills/arkcli-doctor/SKILL.md"
       ],
@@ -195,6 +207,7 @@
     {
       "name": "arkcli-gen",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-gen/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-gen/SKILL.md",
         "~/.codex/skills/arkcli-gen/SKILL.md"
       ],
@@ -210,6 +223,7 @@
     {
       "name": "arkcli-helper",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-helper/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-helper/SKILL.md",
         "~/.codex/skills/arkcli-helper/SKILL.md"
       ],
@@ -225,6 +239,7 @@
     {
       "name": "arkcli-iam",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-iam/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-iam/SKILL.md",
         "~/.codex/skills/arkcli-iam/SKILL.md"
       ],
@@ -240,6 +255,7 @@
     {
       "name": "arkcli-infer-endpoint",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-infer-endpoint/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-infer-endpoint/SKILL.md",
         "~/.codex/skills/arkcli-infer-endpoint/SKILL.md"
       ],
@@ -255,6 +271,7 @@
     {
       "name": "arkcli-models",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-models/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-models/SKILL.md",
         "~/.codex/skills/arkcli-models/SKILL.md"
       ],
@@ -270,6 +287,7 @@
     {
       "name": "arkcli-onboard",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-onboard/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-onboard/SKILL.md",
         "~/.codex/skills/arkcli-onboard/SKILL.md"
       ],
@@ -285,6 +303,7 @@
     {
       "name": "arkcli-plans",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-plans/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-plans/SKILL.md",
         "~/.codex/skills/arkcli-plans/SKILL.md"
       ],
@@ -300,6 +319,7 @@
     {
       "name": "arkcli-pricing",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-pricing/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-pricing/SKILL.md",
         "~/.codex/skills/arkcli-pricing/SKILL.md"
       ],
@@ -315,6 +335,7 @@
     {
       "name": "arkcli-profile",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-profile/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-profile/SKILL.md",
         "~/.codex/skills/arkcli-profile/SKILL.md"
       ],
@@ -330,6 +351,7 @@
     {
       "name": "arkcli-resources",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-resources/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-resources/SKILL.md",
         "~/.codex/skills/arkcli-resources/SKILL.md"
       ],
@@ -345,6 +367,7 @@
     {
       "name": "arkcli-shared",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-shared/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-shared/SKILL.md",
         "~/.codex/skills/arkcli-shared/SKILL.md"
       ],
@@ -360,6 +383,7 @@
     {
       "name": "arkcli-train-finetune",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-train-finetune/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-train-finetune/SKILL.md",
         "~/.codex/skills/arkcli-train-finetune/SKILL.md"
       ],
@@ -375,6 +399,7 @@
     {
       "name": "arkcli-understand",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-understand/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-understand/SKILL.md",
         "~/.codex/skills/arkcli-understand/SKILL.md"
       ],
@@ -390,6 +415,7 @@
     {
       "name": "arkcli-usage",
       "paths": [
+        "~/.agents/skills/arkcli-dispatch/.members/arkcli-usage/INSTRUCTIONS.md",
         "~/.agents/skills/arkcli-usage/SKILL.md",
         "~/.codex/skills/arkcli-usage/SKILL.md"
       ],

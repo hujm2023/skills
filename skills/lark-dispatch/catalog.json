@@ -15,6 +15,7 @@
     {
       "name": "lark-approval",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-approval/INSTRUCTIONS.md",
         "~/.agents/skills/lark-approval/SKILL.md",
         "~/.codex/skills/lark-approval/SKILL.md"
       ],
@@ -29,6 +30,7 @@
     {
       "name": "lark-apps",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-apps/INSTRUCTIONS.md",
         "~/.agents/skills/lark-apps/SKILL.md",
         "~/.codex/skills/lark-apps/SKILL.md"
       ],
@@ -43,6 +45,7 @@
     {
       "name": "lark-attendance",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-attendance/INSTRUCTIONS.md",
         "~/.agents/skills/lark-attendance/SKILL.md",
         "~/.codex/skills/lark-attendance/SKILL.md"
       ],
@@ -57,6 +60,7 @@
     {
       "name": "lark-base",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-base/INSTRUCTIONS.md",
         "~/.agents/skills/lark-base/SKILL.md",
         "~/.codex/skills/lark-base/SKILL.md"
       ],
@@ -71,6 +75,7 @@
     {
       "name": "lark-calendar",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-calendar/INSTRUCTIONS.md",
         "~/.agents/skills/lark-calendar/SKILL.md",
         "~/.codex/skills/lark-calendar/SKILL.md"
       ],
@@ -85,6 +90,7 @@
     {
       "name": "lark-contact",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-contact/INSTRUCTIONS.md",
         "~/.agents/skills/lark-contact/SKILL.md",
         "~/.codex/skills/lark-contact/SKILL.md"
       ],
@@ -99,6 +105,7 @@
     {
       "name": "lark-doc",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-doc/INSTRUCTIONS.md",
         "~/.agents/skills/lark-doc/SKILL.md",
         "~/.codex/skills/lark-doc/SKILL.md"
       ],
@@ -113,6 +120,7 @@
     {
       "name": "lark-drive",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-drive/INSTRUCTIONS.md",
         "~/.agents/skills/lark-drive/SKILL.md",
         "~/.codex/skills/lark-drive/SKILL.md"
       ],
@@ -127,6 +135,7 @@
     {
       "name": "lark-event",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-event/INSTRUCTIONS.md",
         "~/.agents/skills/lark-event/SKILL.md",
         "~/.codex/skills/lark-event/SKILL.md"
       ],
@@ -141,6 +150,7 @@
     {
       "name": "lark-im",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-im/INSTRUCTIONS.md",
         "~/.agents/skills/lark-im/SKILL.md",
         "~/.codex/skills/lark-im/SKILL.md"
       ],
@@ -155,6 +165,7 @@
     {
       "name": "lark-mail",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-mail/INSTRUCTIONS.md",
         "~/.agents/skills/lark-mail/SKILL.md",
         "~/.codex/skills/lark-mail/SKILL.md"
       ],
@@ -169,6 +180,7 @@
     {
       "name": "lark-markdown",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-markdown/INSTRUCTIONS.md",
         "~/.agents/skills/lark-markdown/SKILL.md",
         "~/.codex/skills/lark-markdown/SKILL.md"
       ],
@@ -183,6 +195,7 @@
     {
       "name": "lark-meeting",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-meeting/INSTRUCTIONS.md",
         "~/.agents/skills/lark-meeting/SKILL.md",
         "~/.codex/skills/lark-meeting/SKILL.md"
       ],
@@ -197,6 +210,7 @@
     {
       "name": "lark-minutes",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-minutes/INSTRUCTIONS.md",
         "~/.agents/skills/lark-minutes/SKILL.md",
         "~/.codex/skills/lark-minutes/SKILL.md"
       ],
@@ -211,6 +225,7 @@
     {
       "name": "lark-note",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-note/INSTRUCTIONS.md",
         "~/.agents/skills/lark-note/SKILL.md",
         "~/.codex/skills/lark-note/SKILL.md"
       ],
@@ -225,6 +240,7 @@
     {
       "name": "lark-okr",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-okr/INSTRUCTIONS.md",
         "~/.agents/skills/lark-okr/SKILL.md",
         "~/.codex/skills/lark-okr/SKILL.md"
       ],
@@ -239,6 +255,7 @@
     {
       "name": "lark-openapi-explorer",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-openapi-explorer/INSTRUCTIONS.md",
         "~/.agents/skills/lark-openapi-explorer/SKILL.md",
         "~/.codex/skills/lark-openapi-explorer/SKILL.md"
       ],
@@ -253,6 +270,7 @@
     {
       "name": "lark-pretty-doc",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-pretty-doc/INSTRUCTIONS.md",
         "~/.agents/skills/lark-pretty-doc/SKILL.md",
         "~/.codex/skills/lark-pretty-doc/SKILL.md"
       ],
@@ -264,6 +282,7 @@
     {
       "name": "lark-shared",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-shared/INSTRUCTIONS.md",
         "~/.agents/skills/lark-shared/SKILL.md",
         "~/.codex/skills/lark-shared/SKILL.md"
       ],
@@ -278,6 +297,7 @@
     {
       "name": "lark-sheets",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-sheets/INSTRUCTIONS.md",
         "~/.agents/skills/lark-sheets/SKILL.md",
         "~/.codex/skills/lark-sheets/SKILL.md"
       ],
@@ -292,6 +312,7 @@
     {
       "name": "lark-skill-maker",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-skill-maker/INSTRUCTIONS.md",
         "~/.agents/skills/lark-skill-maker/SKILL.md",
         "~/.codex/skills/lark-skill-maker/SKILL.md"
       ],
@@ -306,6 +327,7 @@
     {
       "name": "lark-slides",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-slides/INSTRUCTIONS.md",
         "~/.agents/skills/lark-slides/SKILL.md",
         "~/.codex/skills/lark-slides/SKILL.md"
       ],
@@ -320,6 +342,7 @@
     {
       "name": "lark-task",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-task/INSTRUCTIONS.md",
         "~/.agents/skills/lark-task/SKILL.md",
         "~/.codex/skills/lark-task/SKILL.md"
       ],
@@ -334,6 +357,7 @@
     {
       "name": "lark-vc",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-vc/INSTRUCTIONS.md",
         "~/.agents/skills/lark-vc/SKILL.md",
         "~/.codex/skills/lark-vc/SKILL.md"
       ],
@@ -348,6 +372,7 @@
     {
       "name": "lark-vc-agent",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-vc-agent/INSTRUCTIONS.md",
         "~/.agents/skills/lark-vc-agent/SKILL.md",
         "~/.codex/skills/lark-vc-agent/SKILL.md"
       ],
@@ -362,6 +387,7 @@
     {
       "name": "lark-whiteboard",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-whiteboard/INSTRUCTIONS.md",
         "~/.agents/skills/lark-whiteboard/SKILL.md",
         "~/.codex/skills/lark-whiteboard/SKILL.md"
       ],
@@ -376,6 +402,7 @@
     {
       "name": "lark-wiki",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-wiki/INSTRUCTIONS.md",
         "~/.agents/skills/lark-wiki/SKILL.md",
         "~/.codex/skills/lark-wiki/SKILL.md"
       ],
@@ -390,6 +417,7 @@
     {
       "name": "lark-workflow-meeting-summary",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-workflow-meeting-summary/INSTRUCTIONS.md",
         "~/.agents/skills/lark-workflow-meeting-summary/SKILL.md",
         "~/.codex/skills/lark-workflow-meeting-summary/SKILL.md"
       ],
@@ -404,6 +432,7 @@
     {
       "name": "lark-workflow-standup-report",
       "paths": [
+        "~/.agents/skills/lark-dispatch/.members/lark-workflow-standup-report/INSTRUCTIONS.md",
         "~/.agents/skills/lark-workflow-standup-report/SKILL.md",
         "~/.codex/skills/lark-workflow-standup-report/SKILL.md"
       ],

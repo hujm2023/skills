@@ -1,6 +1,6 @@
 ---
 name: hjm-dev-workflow
-description: Coordinate software work from requirements through implementation, review, and handoff when the user wants a development workflow or a multi-stage change lacks a project-owned process. Defer to existing project workflow and documentation skills; skip routine edits and standalone explanations.
+description: Coordinate software work from requirements through implementation, review, and handoff. Also route explicit requests for domain models, design stress tests, throwaway prototypes, implementation plans, or codebase knowledge graphs. Defer to existing project workflow and documentation skills; skip routine edits and standalone explanations.
 ---
 
 # Development workflow
@@ -31,6 +31,20 @@ Read only the reference needed now. Start where the work actually is; do not rep
 | Pause, transfer, or resume unfinished work | [Handoff](references/handoff.md) | Enough current state for the next agent to continue |
 
 A clear request can go straight to implementation. A review request stays a review unless fixes are requested. Completion may be a verified local diff; create commits or pull requests according to the user's request and the repository's process.
+
+## Optional methods
+
+When the project has no designated owner for the requested method, select one entry from [catalog.json](catalog.json). Prefer the nested instructions; use the listed legacy path if it is the only readable one.
+
+| Requested work | Read on demand |
+|---|---|
+| Model terminology, domain boundaries, or architecture decisions | `domain-modeling` |
+| Stress-test a plan or decision | `grilling` |
+| Test a design with a throwaway prototype | `prototype` |
+| Turn agreed requirements into steps, or execute an existing plan | `writing-plans` or `executing-plans` for the requested stage |
+| Explicitly request a knowledge graph, or work in a project with `graphify-out/` where the graph is relevant | `graphify` |
+
+Use these methods within the user's scope and project workflow. Treat a named optional helper inside a method as optional when it is unavailable; do not silently install it or restart planning.
 
 ## Delegate with clear ownership
 

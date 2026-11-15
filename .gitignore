@@ -44,3 +44,4 @@ trash/
 
 # Private machine-to-machine packages; never publish these.
 /local/
+/skills/*/.members/

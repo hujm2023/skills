@@ -22,6 +22,7 @@ except ImportError:
 
 ROUTERS = ('go-code-governance', 'lark-dispatch', 'arkcli-dispatch',
            'writing-dispatch', 'diagram-dispatch')
+OPTIONAL_ROUTERS = ('hjm-dev-workflow', 'argos', 'bytedcli')
 VISIBLE = {'show-me', 'design-lark-chart', 'feishu-whiteboard-pro',
            'hjm-dev-workflow', 'kami', *ROUTERS}
 TABLE = re.compile(r'(?m)^[ \t]*(\[\[?[^\r\n]+?\]\]?)[ \t]*(?:#[^\r\n]*)?$')
@@ -31,6 +32,21 @@ ENABLED = re.compile(r'(?m)^([ \t]*enabled[ \t]*=[ \t]*)(true|false)([ \t]*(?:#[
 
 def load_json(path, default):
     return json.loads(path.read_text()) if path.exists() else default
+
+
+def group_catalogs(home, catalog_root):
+    groups = {}
+    for router in ROUTERS + OPTIONAL_ROUTERS:
+        path = catalog_root / router / 'catalog.json'
+        if router in OPTIONAL_ROUTERS and not path.is_file():
+            path = home / '.agents/skills' / router / 'catalog.json'
+            if not path.is_file():
+                continue
+        group = load_json(path, None)
+        if not group or group.get('router') != router:
+            raise ValueError('Missing/mismatched catalog for ' + router)
+        groups[router] = group['members']
+    return groups
 
 
 def expand_path(value, home):
@@ -157,14 +173,12 @@ def make_plan(home, catalog_root):
         scope['config'] = str(config_path)
     by_router = {g['router']['name']: g for g in registry.setdefault('groups', [])}
     desired, missing, warnings = {}, [], []
-    preserve_visible = set(VISIBLE)
+    catalogs = group_catalogs(home, catalog_root)
+    preserve_visible = set(VISIBLE) | catalogs.keys()
     for group in old.get('groups', []):
         preserve_visible.update(c['name'].split(':')[-1] for c in group.get('children', [])
                                 if c.get('visibility') == 'visible')
-    for router in ROUTERS:
-        catalog = load_json(catalog_root / router / 'catalog.json', None)
-        if not catalog or catalog.get('router') != router:
-            raise ValueError('Missing/mismatched catalog for ' + router)
+    for router, members in catalogs.items():
         router_paths = candidates(router, ['~/.agents/skills/' + router + '/SKILL.md',
                                            '~/.codex/skills/' + router + '/SKILL.md'], home, warnings)
         if not router_paths:
@@ -178,10 +192,10 @@ def make_plan(home, catalog_root):
             registry['groups'].append(group)
         group['router']['path'] = str(router_paths[0])
         old_children = group.get('children', [])
-        catalog_names = {m['name'] for m in catalog['members']}
+        catalog_names = {m['name'] for m in members}
         # Preserve out-of-catalog records; update only this catalog's exact names.
         children = [c for c in old_children if c['name'].split(':')[-1] not in catalog_names]
-        for member in catalog['members']:
+        for member in members:
             name = member['name']
             paths = candidates(name, member['paths'], home, warnings)
             if not paths:
@@ -214,7 +228,7 @@ def make_plan(home, catalog_root):
     old_text = config_path.read_text() if config_path.exists() else ''
     new_text, changes = rewrite_config(old_text, desired, home)
     registry['catalog_loading'] = {'schema_version': 1, 'scope': 'user',
-                                   'routers': list(ROUTERS), 'validation': 'configuration-only'}
+                                   'routers': list(catalogs), 'validation': 'configuration-only'}
     return config_path, registry_path, old_text, new_text, old, registry, changes, missing, warnings
 
 

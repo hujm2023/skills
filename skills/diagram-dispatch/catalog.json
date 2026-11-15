@@ -15,6 +15,7 @@
     {
       "name": "c4-architecture",
       "paths": [
+        "~/.agents/skills/diagram-dispatch/.members/c4-architecture/INSTRUCTIONS.md",
         "~/.agents/skills/c4-architecture/SKILL.md",
         "~/.codex/skills/c4-architecture/SKILL.md"
       ],
@@ -29,6 +30,7 @@
     {
       "name": "pretty-mermaid",
       "paths": [
+        "~/.agents/skills/diagram-dispatch/.members/pretty-mermaid/INSTRUCTIONS.md",
         "~/.agents/skills/pretty-mermaid/SKILL.md",
         "~/.codex/skills/pretty-mermaid/SKILL.md"
       ],

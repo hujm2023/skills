@@ -15,6 +15,7 @@
     {
       "name": "golang-benchmark",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-benchmark/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-benchmark/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-benchmark/SKILL.md",
         "~/.agents/skills/golang-benchmark/SKILL.md",
@@ -31,6 +32,7 @@
     {
       "name": "golang-cli",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-cli/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-cli/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-cli/SKILL.md",
         "~/.agents/skills/golang-cli/SKILL.md",
@@ -47,6 +49,7 @@
     {
       "name": "golang-code-style",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-code-style/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-code-style/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-code-style/SKILL.md",
         "~/.agents/skills/golang-code-style/SKILL.md",
@@ -63,6 +66,7 @@
     {
       "name": "golang-concurrency",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-concurrency/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-concurrency/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-concurrency/SKILL.md",
         "~/.agents/skills/golang-concurrency/SKILL.md",
@@ -79,6 +83,7 @@
     {
       "name": "golang-context",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-context/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-context/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-context/SKILL.md",
         "~/.agents/skills/golang-context/SKILL.md",
@@ -95,6 +100,7 @@
     {
       "name": "golang-continuous-integration",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-continuous-integration/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-continuous-integration/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-continuous-integration/SKILL.md",
         "~/.agents/skills/golang-continuous-integration/SKILL.md",
@@ -111,6 +117,7 @@
     {
       "name": "golang-data-structures",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-data-structures/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-data-structures/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-data-structures/SKILL.md",
         "~/.agents/skills/golang-data-structures/SKILL.md",
@@ -127,6 +134,7 @@
     {
       "name": "golang-database",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-database/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-database/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-database/SKILL.md",
         "~/.agents/skills/golang-database/SKILL.md",
@@ -143,6 +151,7 @@
     {
       "name": "golang-dependency-injection",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-dependency-injection/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-dependency-injection/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-dependency-injection/SKILL.md",
         "~/.agents/skills/golang-dependency-injection/SKILL.md",
@@ -159,6 +168,7 @@
     {
       "name": "golang-dependency-management",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-dependency-management/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-dependency-management/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-dependency-management/SKILL.md",
         "~/.agents/skills/golang-dependency-management/SKILL.md",
@@ -175,6 +185,7 @@
     {
       "name": "golang-design-patterns",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-design-patterns/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-design-patterns/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-design-patterns/SKILL.md",
         "~/.agents/skills/golang-design-patterns/SKILL.md",
@@ -191,6 +202,7 @@
     {
       "name": "golang-documentation",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-documentation/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-documentation/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-documentation/SKILL.md",
         "~/.agents/skills/golang-documentation/SKILL.md",
@@ -207,6 +219,7 @@
     {
       "name": "golang-error-handling",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-error-handling/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-error-handling/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-error-handling/SKILL.md",
         "~/.agents/skills/golang-error-handling/SKILL.md",
@@ -223,6 +236,7 @@
     {
       "name": "golang-google-wire",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-google-wire/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-google-wire/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-google-wire/SKILL.md",
         "~/.agents/skills/golang-google-wire/SKILL.md",
@@ -239,6 +253,7 @@
     {
       "name": "golang-gopls",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-gopls/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-gopls/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-gopls/SKILL.md",
         "~/.agents/skills/golang-gopls/SKILL.md",
@@ -255,6 +270,7 @@
     {
       "name": "golang-graphql",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-graphql/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-graphql/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-graphql/SKILL.md",
         "~/.agents/skills/golang-graphql/SKILL.md",
@@ -271,6 +287,7 @@
     {
       "name": "golang-grpc",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-grpc/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-grpc/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-grpc/SKILL.md",
         "~/.agents/skills/golang-grpc/SKILL.md",
@@ -287,6 +304,7 @@
     {
       "name": "golang-how-to",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-how-to/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-how-to/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-how-to/SKILL.md",
         "~/.agents/skills/golang-how-to/SKILL.md",
@@ -303,6 +321,7 @@
     {
       "name": "golang-lint",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-lint/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-lint/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-lint/SKILL.md",
         "~/.agents/skills/golang-lint/SKILL.md",
@@ -319,6 +338,7 @@
     {
       "name": "golang-modernize",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-modernize/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-modernize/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-modernize/SKILL.md",
         "~/.agents/skills/golang-modernize/SKILL.md",
@@ -335,6 +355,7 @@
     {
       "name": "golang-naming",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-naming/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-naming/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-naming/SKILL.md",
         "~/.agents/skills/golang-naming/SKILL.md",
@@ -351,6 +372,7 @@
     {
       "name": "golang-observability",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-observability/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-observability/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-observability/SKILL.md",
         "~/.agents/skills/golang-observability/SKILL.md",
@@ -367,6 +389,7 @@
     {
       "name": "golang-performance",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-performance/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-performance/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-performance/SKILL.md",
         "~/.agents/skills/golang-performance/SKILL.md",
@@ -383,6 +406,7 @@
     {
       "name": "golang-pkg-go-dev",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-pkg-go-dev/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-pkg-go-dev/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-pkg-go-dev/SKILL.md",
         "~/.agents/skills/golang-pkg-go-dev/SKILL.md",
@@ -399,6 +423,7 @@
     {
       "name": "golang-popular-libraries",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-popular-libraries/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-popular-libraries/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-popular-libraries/SKILL.md",
         "~/.agents/skills/golang-popular-libraries/SKILL.md",
@@ -415,6 +440,7 @@
     {
       "name": "golang-project-layout",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-project-layout/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-project-layout/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-project-layout/SKILL.md",
         "~/.agents/skills/golang-project-layout/SKILL.md",
@@ -431,6 +457,7 @@
     {
       "name": "golang-refactoring",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-refactoring/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-refactoring/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-refactoring/SKILL.md",
         "~/.agents/skills/golang-refactoring/SKILL.md",
@@ -447,6 +474,7 @@
     {
       "name": "golang-safety",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-safety/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-safety/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-safety/SKILL.md",
         "~/.agents/skills/golang-safety/SKILL.md",
@@ -463,6 +491,7 @@
     {
       "name": "golang-samber-do",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-samber-do/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-samber-do/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-samber-do/SKILL.md",
         "~/.agents/skills/golang-samber-do/SKILL.md",
@@ -479,6 +508,7 @@
     {
       "name": "golang-samber-hot",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-samber-hot/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-samber-hot/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-samber-hot/SKILL.md",
         "~/.agents/skills/golang-samber-hot/SKILL.md",
@@ -495,6 +525,7 @@
     {
       "name": "golang-samber-lo",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-samber-lo/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-samber-lo/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-samber-lo/SKILL.md",
         "~/.agents/skills/golang-samber-lo/SKILL.md",
@@ -511,6 +542,7 @@
     {
       "name": "golang-samber-mo",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-samber-mo/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-samber-mo/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-samber-mo/SKILL.md",
         "~/.agents/skills/golang-samber-mo/SKILL.md",
@@ -527,6 +559,7 @@
     {
       "name": "golang-samber-oops",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-samber-oops/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-samber-oops/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-samber-oops/SKILL.md",
         "~/.agents/skills/golang-samber-oops/SKILL.md",
@@ -543,6 +576,7 @@
     {
       "name": "golang-samber-ro",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-samber-ro/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-samber-ro/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-samber-ro/SKILL.md",
         "~/.agents/skills/golang-samber-ro/SKILL.md",
@@ -559,6 +593,7 @@
     {
       "name": "golang-samber-slog",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-samber-slog/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-samber-slog/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-samber-slog/SKILL.md",
         "~/.agents/skills/golang-samber-slog/SKILL.md",
@@ -575,6 +610,7 @@
     {
       "name": "golang-security",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-security/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-security/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-security/SKILL.md",
         "~/.agents/skills/golang-security/SKILL.md",
@@ -591,6 +627,7 @@
     {
       "name": "golang-spf13-cobra",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-spf13-cobra/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-spf13-cobra/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-spf13-cobra/SKILL.md",
         "~/.agents/skills/golang-spf13-cobra/SKILL.md",
@@ -607,6 +644,7 @@
     {
       "name": "golang-spf13-viper",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-spf13-viper/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-spf13-viper/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-spf13-viper/SKILL.md",
         "~/.agents/skills/golang-spf13-viper/SKILL.md",
@@ -623,6 +661,7 @@
     {
       "name": "golang-stay-updated",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-stay-updated/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-stay-updated/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-stay-updated/SKILL.md",
         "~/.agents/skills/golang-stay-updated/SKILL.md",
@@ -639,6 +678,7 @@
     {
       "name": "golang-stretchr-testify",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-stretchr-testify/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-stretchr-testify/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-stretchr-testify/SKILL.md",
         "~/.agents/skills/golang-stretchr-testify/SKILL.md",
@@ -655,6 +695,7 @@
     {
       "name": "golang-structs-interfaces",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-structs-interfaces/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-structs-interfaces/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-structs-interfaces/SKILL.md",
         "~/.agents/skills/golang-structs-interfaces/SKILL.md",
@@ -671,6 +712,7 @@
     {
       "name": "golang-swagger",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-swagger/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-swagger/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-swagger/SKILL.md",
         "~/.agents/skills/golang-swagger/SKILL.md",
@@ -687,6 +729,7 @@
     {
       "name": "golang-testing",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-testing/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-testing/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-testing/SKILL.md",
         "~/.agents/skills/golang-testing/SKILL.md",
@@ -703,6 +746,7 @@
     {
       "name": "golang-troubleshooting",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-troubleshooting/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-troubleshooting/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-troubleshooting/SKILL.md",
         "~/.agents/skills/golang-troubleshooting/SKILL.md",
@@ -719,6 +763,7 @@
     {
       "name": "golang-uber-dig",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-uber-dig/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-uber-dig/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-uber-dig/SKILL.md",
         "~/.agents/skills/golang-uber-dig/SKILL.md",
@@ -735,6 +780,7 @@
     {
       "name": "golang-uber-fx",
       "paths": [
+        "~/.agents/skills/go-code-governance/.members/golang-uber-fx/INSTRUCTIONS.md",
         "~/.agents/skills/cc-skills-golang/skills/golang-uber-fx/SKILL.md",
         "~/.codex/skills/cc-skills-golang/skills/golang-uber-fx/SKILL.md",
         "~/.agents/skills/golang-uber-fx/SKILL.md",

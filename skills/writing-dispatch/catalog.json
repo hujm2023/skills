@@ -15,6 +15,7 @@
     {
       "name": "hjm-doc-writing",
       "paths": [
+        "~/.agents/skills/writing-dispatch/.members/hjm-doc-writing/INSTRUCTIONS.md",
         "~/.agents/skills/hjm-doc-writing/SKILL.md",
         "~/.codex/skills/hjm-doc-writing/SKILL.md"
       ],
@@ -26,6 +27,7 @@
     {
       "name": "humanizer-zh",
       "paths": [
+        "~/.agents/skills/writing-dispatch/.members/humanizer-zh/INSTRUCTIONS.md",
         "~/.agents/skills/humanizer-zh/SKILL.md",
         "~/.codex/skills/humanizer-zh/SKILL.md"
       ],
@@ -40,6 +42,7 @@
     {
       "name": "technical-docs-craft",
       "paths": [
+        "~/.agents/skills/writing-dispatch/.members/technical-docs-craft/INSTRUCTIONS.md",
         "~/.agents/skills/technical-docs-craft/SKILL.md",
         "~/.codex/skills/technical-docs-craft/SKILL.md"
       ],
@@ -51,6 +54,7 @@
     {
       "name": "technical-docs-methodology",
       "paths": [
+        "~/.agents/skills/writing-dispatch/.members/technical-docs-methodology/INSTRUCTIONS.md",
         "~/.agents/skills/technical-docs-methodology/SKILL.md",
         "~/.codex/skills/technical-docs-methodology/SKILL.md"
       ],
@@ -62,6 +66,7 @@
     {
       "name": "technical-explanation-doc-writer",
       "paths": [
+        "~/.agents/skills/writing-dispatch/.members/technical-explanation-doc-writer/INSTRUCTIONS.md",
         "~/.agents/skills/technical-explanation-doc-writer/SKILL.md",
         "~/.codex/skills/technical-explanation-doc-writer/SKILL.md"
       ],
@@ -69,6 +74,36 @@
       "discovery": "router-only",
       "source": null,
       "source_status": "not-verified-by-this-catalog"
+    },
+    {
+      "name": "bilingual-reading-doc",
+      "paths": [
+        "~/.agents/skills/writing-dispatch/.members/bilingual-reading-doc/INSTRUCTIONS.md",
+        "~/.agents/skills/bilingual-reading-doc/SKILL.md",
+        "~/.codex/skills/bilingual-reading-doc/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only"
+    },
+    {
+      "name": "doc-coauthoring",
+      "paths": [
+        "~/.agents/skills/writing-dispatch/.members/doc-coauthoring/INSTRUCTIONS.md",
+        "~/.agents/skills/doc-coauthoring/SKILL.md",
+        "~/.codex/skills/doc-coauthoring/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only"
+    },
+    {
+      "name": "internal-comms",
+      "paths": [
+        "~/.agents/skills/writing-dispatch/.members/internal-comms/INSTRUCTIONS.md",
+        "~/.agents/skills/internal-comms/SKILL.md",
+        "~/.codex/skills/internal-comms/SKILL.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only"
     }
   ]
 }
