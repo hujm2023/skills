@@ -23,6 +23,24 @@ description: 为 Go 实现、评审和重构选择已安装的 CC Go 规范，�
 CC 套件可作为 `cc-skills-golang:golang-*` 暴露，也可按独立子名安装。
 优先查本入口的 `.members/<子名>/INSTRUCTIONS.md`；兼容旧安装的候选路径见 catalog。
 
+## 个人 Go 编码规范与优先级
+
+本仓库维护了一套跨项目可复用的个人 Go 编码规范，位于 [standards/go/README.md](../../standards/go/README.md)，按主题分为：
+
+- [注释、文档与 ASCII 源码图](../../standards/go/comments-and-docs.md)（中文普通注释、Go doc 格式、`interface` 及每个显式声明方法强制紧邻注释、复杂关系 ASCII 图、工具语义注释保护）
+- [命名、风格、错误与边界](../../standards/go/style-and-naming.md)
+- [深模块、窄接口与反 Slop 架构](../../standards/go/architecture.md)
+- [并发、Context 与生命周期](../../standards/go/concurrency-and-lifecycle.md)
+- [测试、Lint 与增量验证](../../standards/go/testing-and-tooling.md)
+
+发生规则重叠或冲突时，按以下顺序裁定：
+
+1. **目标项目自有合同**（项目 `CODING_STANDARDS.md`、`AGENTS.md`、既有接口契约与测试）
+2. **本仓库个人 Go 编码规范**（`standards/go/`）
+3. **已安装的 CC Go 子技能**（`.members/golang-*` 作为具体主题和三方库的社区默认参考）
+
+涉及包依赖方向、环、字段外泄、浅包、过度导出等结构审计，或设计新包/新服务时，配合仓库内的 [go-deslop](../go-deslop/SKILL.md) 执行。
+
 ## 应用规则
 
 - 项目合同优先于通用风格。`nil`/empty、JSON、类型身份、错误匹配、取消和资源生命周期按可观察行为判断，不能为了统一写法改变语义。
