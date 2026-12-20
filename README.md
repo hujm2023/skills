@@ -1,21 +1,37 @@
-# Shared development skills
+# Shared development skills and standards
 
-Personal, portable development skills maintained in one Git repository and distributed with [Skillshare](https://github.com/runkids/skillshare). Project-specific skills and policies stay in their owning repositories.
+Personal, portable development skills and engineering standards maintained in one Git repository and distributed with [Skillshare](https://github.com/runkids/skillshare). Project-specific skills and policies stay in their owning repositories.
 
 ## Available skills
 
 | Skill | Purpose |
 | --- | --- |
-| [hjm-dev-workflow](skills/hjm-dev-workflow/SKILL.md) | Coordinate planning, implementation, review and handoff where the project has no existing owner for that stage. |
+| [hjm-dev-workflow](skills/hjm-dev-workflow/SKILL.md) | Coordinate planning, spec review, implementation, code review and handoff where the project has no existing owner for that stage. |
 | [arkcli-dispatch](skills/arkcli-dispatch/SKILL.md) | Route explicit BytePlus/ArkCLI tasks to installed supplier skills. |
 | [lark-dispatch](skills/lark-dispatch/SKILL.md) | Select installed Lark skills by resource and requested operation. |
-| [go-code-governance](skills/go-code-governance/SKILL.md) | Select relevant installed CC Go rules while preserving project contracts. |
+| [go-code-governance](skills/go-code-governance/SKILL.md) | Select relevant installed CC Go rules and apply personal Go standards while preserving project contracts. |
+| [go-deslop](skills/go-deslop/SKILL.md) | Audit and architect Go codebases for deep modules and narrow interfaces using the bundled zero-dependency `godeslop` analyzer. |
 | [writing-dispatch](skills/writing-dispatch/SKILL.md) | Select the project writing owner or an installed specialist for the current task. |
 | [diagram-dispatch](skills/diagram-dispatch/SKILL.md) | Route concise explanations, C4, Mermaid and editable platform diagrams. |
+| [worktree-maintenance](skills/worktree-maintenance/SKILL.md) | Inventory, classify and safely clean up linked Git worktrees for a specified repository. |
+| [hjm-feishu-board](skills/hjm-feishu-board/SKILL.md) | Create and refine editable native Feishu whiteboards via OpenAPI raw nodes with visual preview verification. |
+
+## Engineering standards
+
+Repository standards are excluded from Skillshare discovery via `.skillignore` and referenced directly from documentation or skills such as `go-code-governance`.
+
+- [Go 编码规范总纲](standards/go/README.md)：跨项目通用的个人 Go 默认规范（优先级低于目标项目自有合同，高于社区默认）。
+  - [注释、文档与 ASCII 源码图](standards/go/comments-and-docs.md)
+  - [命名、风格、错误与边界](standards/go/style-and-naming.md)
+  - [深模块、窄接口与反 Slop 架构](standards/go/architecture.md)
+  - [并发、Context 与生命周期](standards/go/concurrency-and-lifecycle.md)
+  - [测试、Lint 与增量验证](standards/go/testing-and-tooling.md)
 
 See [global layout](docs/global-layout.md) for router catalogs and dependency ownership. Catalogs describe candidates; they do not install dependencies or change client discovery settings.
 
 See [workflow design](docs/workflow-design.md) for the comparison with pstack and Matt Pocock's skills and the decisions behind this workflow.
+
+See [routing maintenance](docs/routing-maintenance.md) for router ownership boundaries, regression scenarios and upgrade procedures.
 
 ## Skillshare setup
 
@@ -44,11 +60,14 @@ targets:
         - skills__arkcli-dispatch
         - skills__lark-dispatch
         - skills__go-code-governance
+        - skills__go-deslop
         - skills__writing-dispatch
         - skills__diagram-dispatch
+        - skills__worktree-maintenance
+        - skills__hjm-feishu-board
 ```
 
-Use the exact source-name allowlist even with standard target naming. A bare skill name is not the nested source selector. This example manages only these six public packages; it does not select every skill under the repository root. Keep existing supplier-owned and plugin-owned entries out of competing write targets.
+Use the exact source-name allowlist even with standard target naming. A bare skill name is not the nested source selector. This example manages only these nine public packages; it does not select every skill under the repository root. Keep existing supplier-owned and plugin-owned entries out of competing write targets.
 
 ```sh
 skillshare sync --dry-run
