@@ -56,3 +56,7 @@ Matt Pocock:
 ## Attribution and license
 
 The workflow text in this repository is original writing informed by the public engineering methods above; it does not vendor either upstream skill collection. pstack is MIT licensed, copyright 2026 Lauren Tan ([license](https://github.com/cursor/plugins/blob/3dbd22ff12742fb28c9700b9760baa29ed41dc13/pstack/LICENSE)). Matt Pocock's collection is MIT licensed, copyright 2026 Matt Pocock ([license](https://github.com/mattpocock/skills/blob/5863806dd4e15c63174bee4e7515a4256792ecfa/LICENSE)). If a future change incorporates their text or other substantial material, retain the applicable copyright and full license with that material.
+
+## 路由维护
+
+调整入口职责、适配方法或升级时，使用[路由职责与回归维护](routing-maintenance.md)核对高频边界、实际会话证据和回退范围。

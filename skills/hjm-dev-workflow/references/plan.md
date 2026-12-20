@@ -1,18 +1,34 @@
-# Plan a bounded change
+# Plan a bounded change and write its spec
 
-Establish the intended behavior and the smallest useful acceptance signal. Reuse decisions already made in the conversation, issue, or project specification. Resolve facts by inspecting source and running focused experiments; reserve questions for product choices, missing constraints, or consequences the available evidence cannot settle.
+Use this reference only for a stage not owned by the project. Investigate the current implementation and relevant prior decisions before asking questions. Separate verified facts, assumptions and user choices; a discoverable path, API or constraint is an investigation task, not a question for the user.
 
-For a small change, a short description of behavior and verification is enough. For a larger one, identify:
+For a small unambiguous change, a short statement of behavior and its check is enough. For non-trivial development, or whenever the user requests a spec, prepare a reviewable specification. An existing project plan can serve as that spec if it contains the required behavior and acceptance; do not create a parallel document just to rename it.
 
-- The behavior to add or change, and the observable outcome that would satisfy it.
-- The relevant current behavior and the interfaces that constrain the change.
-- Dependencies between implementation slices and where integration will be checked.
-- Material uncertainty and the cheapest experiment that could resolve it.
+Before writing process material, follow [materials](materials.md): establish or reuse the task worktree, physical root, branch, baseline and one ignored material directory. Keep unrelated local edits intact. Investigation and independent explanation do not need a development worktree merely to proceed.
 
-When state or ownership is central, sketch the data and its transitions before distributing code work. Prefer the project's existing vocabulary and public interfaces. Compare structurally different designs only when the choice has meaningful consequences; avoid generating alternatives merely to fill a template.
+## Define the contract
 
-Use a prototype to answer a named question. Keep its status and conclusion explicit so exploratory code does not quietly become production architecture.
+Scale the length to the task, covering:
 
-Record durable domain decisions through the project's existing document owner. A glossary entry describes a domain concept; it should not become a scratch specification. An ADR earns its place when the decision has real alternatives, lasting consequences, and a rationale future maintainers would otherwise miss.
+- The original problem, affected user or caller, current behavior and explicit non-goals.
+- Numbered desired behaviors and observable acceptance criteria, including meaningful failure and boundary cases.
+- Module and interface ownership, important states and transitions, failure semantics, compatibility and alternatives that matter.
+- Test or observation boundaries, relevant existing checks, required environment and evidence still needed.
+- Unknowns that could invalidate the design, and the cheapest experiment that could resolve each.
+- Accepted decisions, original requirement references, source revision and existing authorization facts.
 
-Proceed within the established authorization once the change is clear. If the user requested a plan only or an explicit checkpoint, deliver that result and stop before implementation. Do not manufacture a new checkpoint for every module or test boundary.
+Describe stable behavior rather than prescribing every implementation line. Use current source paths and symbols as revision-bound evidence. Keep terms in the project's existing glossary; proposed behavior does not become a canonical fact merely because it appears in the spec.
+
+## Resolve consequential decisions
+
+Pressure-test only choices that could change the design, safety boundary or acceptance. Trace their prerequisites; ask together the independent decisions that can be answered now, giving a recommended choice and its tradeoff. Investigate facts yourself and continue independent work while awaiting a decision. Do not interview again about accepted, unchanged choices or prolong a small task to exhaust a checklist.
+
+Use [experiment](experiment.md) when a compatibility, state or UI question needs observation. Compare genuinely different designs only when that comparison could change the decision. Record rejected alternatives when their rationale will matter later.
+
+## Review and optional task slicing
+
+Mark unresolved material decisions as draft. A ready spec has clear behavior and feasible acceptance, but readiness grants no implementation permission. Send its current version and separate original requirement/correction evidence to [spec review](spec-review.md) before source implementation in this shared workflow.
+
+After review, split only work that needs multiple coherent slices. Each slice has a complete observable behavior, acceptance, owned boundaries and real blocking dependencies. Fix shared contracts first; serialize overlapping writes. Check that slices cover the accepted spec without adding scope and that dependencies are acyclic. A single-context task can use the spec directly without a tickets directory.
+
+For a spec-only request, deliver the material path, baseline, maturity, open decisions and next step, then stop. Otherwise continue within existing authorization and applicable project stage gates; a new test boundary alone does not require a new approval round.

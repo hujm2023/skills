@@ -1,16 +1,18 @@
 # Preserve work across sessions
 
-Write a handoff only when transfer, pause, or resumption needs persistent state. Use the project's established destination, or the location the user requests. Keep private environment details out of a shared workflow source repository.
+Use the project's existing state/handoff file and [materials](materials.md) contract when transfer, pause or resumption needs persistence. Maintain one current record; do not add a second JSON file or copy mutable status into worker worktrees.
 
-Include the facts the next worker cannot safely infer:
+Keep the facts the next worker cannot safely infer:
 
-- The original objective, current scope, accepted decisions, and any explicit stop condition.
-- The repository or worktree, branch, current revision, and relevant uncommitted work; identify unrelated user changes.
-- What is complete, what remains, and the next actionable step.
-- Verification already run, the state it covered, and any failing or unavailable checks.
-- Relevant local processes or temporary artifacts, with their purpose and ownership.
-- Existing authorization and unresolved decisions, without turning prior approval into broader permission.
+- Original objective, later corrections, accepted decisions and explicit stop conditions, with original requirement references separate from the current spec.
+- Task/worktree identity, branch, baseline and current implementation revision, spec version and review record; identify unrelated uncommitted work.
+- Current stage, completed and remaining work, blockers and next actionable step.
+- Checks actually run, inputs they cover, evidence locations, failures and unavailable checks; explain reused or invalidated evidence without creating a new pass.
+- Relevant processes or temporary artifacts, with purpose and ownership.
+- Existing authorization facts and unresolved decisions, without treating status as permission.
 
-Link the authoritative specification and artifacts instead of duplicating them. Exclude secrets and unnecessary transcripts. A handoff is a current-state record, not a chronological activity log.
+Link authoritative artifacts rather than duplicating them. Exclude secrets and unnecessary transcripts. The main agent updates shared state using the project's helper and concurrency guard when present; workers return observations. A handoff is current state, not a full chronological activity log.
 
-When resuming, reread current repository instructions and confirm that the revision, working tree, and any process or remote status still match. Reuse valid evidence; refresh stale facts before dependent actions. Continue the outstanding task rather than restarting completed planning or asking for decisions already settled.
+On resume, reread applicable project instructions and verify physical root, branch, revision, working tree, material readability and any relevant process/remote state. Reuse valid decisions and evidence, refresh drift before dependent actions and continue the unfinished stage. A status question during active work needs a brief answer, not a fresh planning cycle.
+
+An archived handoff is evidence of past work, not authority to resume in an unrelated checkout. If a path has moved, establish the new task identity and one current material source before proceeding. Preserve files through authorized archive/cleanup rather than assuming ignored material is disposable.

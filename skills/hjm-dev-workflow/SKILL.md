@@ -1,57 +1,51 @@
 ---
 name: hjm-dev-workflow
-description: Coordinate software work from requirements through implementation, review, and handoff. Also route explicit requests for domain models, design stress tests, throwaway prototypes, implementation plans, or codebase knowledge graphs. Defer to existing project workflow and documentation skills; skip routine edits and standalone explanations.
+description: Coordinate non-trivial software changes, turn agreed requirements into a local spec, review a spec before implementation, resume and deliver a scoped change, or handle explicit requests to delegate parallel investigations using the current host's agents. Use for missing project workflow stages; defer to project owners and explicit stage entrypoints. Skip standalone explanations, visual design, and routine edits that need no coordination.
 ---
 
 # Development workflow
 
-Supply the missing coordination for the current task. Keep shared engineering methods here; keep project commands, domain rules, document destinations, and release policy in the project.
+Supply the missing coordination for the current stage. Project rules own commands, domain language, document destinations, worktree tools and delivery policy. Keep one task owner; specialists contribute a bounded method or check.
 
-## Find the owner first
+## Resolve ownership and current scope
 
-Read the applicable repository instructions and any workflow skill they designate for this task. Resolve a referenced project skill from the project's own paths before looking for a shared skill with the same name.
+Read applicable repository instructions and resolve project-owned skills from their project paths first. If the project owns this stage, use that owner instead of running a shared pipeline beside it. A missing project skill is a recovery gap, not permission to replace it with a same-name global package. Preserve explicit project entrypoints; recognizing a development request does not invoke every stage.
 
-- If the project owns the requested stage, use that workflow. Do not run a second planning, implementation, or review pipeline beside it.
-- Use the references below only for a stage the project leaves open. A language or writing skill can still own its specific standards within that stage.
-- Existing document owners decide terminology, templates, and destinations. Reuse their glossary, specifications, and decisions; do not introduce competing documents or a new folder convention.
+Determine ownership for the actual artifact: reviewing an unimplemented spec is different from checking source code against a spec. A project `code-review` owner for the latter does not by name alone own the former. Follow an explicit project spec-review policy when present; otherwise this skill can supply that missing stage without invoking the project's implementation pipeline.
 
-If a project-owned workflow is missing or unreadable, report that gap and follow the project's recovery rule. Do not treat its absence as permission to substitute this workflow. Preserve project stages that require explicit invocation.
+Keep the original objective, later corrections, accepted decisions and authorization together. A status question does not cancel the task. Follow explicit user changes to the workflow; do not ask again for unchanged decisions. This skill grants no permission to publish, message others, merge, deploy or modify unrelated configuration.
 
-Keep the user's original objective, later corrections, accepted decisions, and prior authorization together. A short status question does not cancel ongoing work. Ask again only when a consequential decision remains unresolved or an action exceeds the established scope. This skill grants no new permission to publish, message others, merge, deploy, or change unrelated configuration.
+## Select only the current reference
 
-## Choose the current stage
+| Current task | Read | Result |
+| --- | --- | --- |
+| Clarify behavior or turn discussion into a spec | [Plan/spec](references/plan.md) | Bounded behavior, decisions and observable acceptance |
+| Assess a spec before source implementation | [Spec review](references/spec-review.md) | Findings and a verdict tied to that spec and original requirements |
+| Build, fix, migrate or execute an accepted plan | [Implement](references/implement.md) | Focused changes and actual behavior evidence |
+| Review code, check acceptance or deliver an authorized change | [Review/delivery](references/review.md) | Requirements and standards findings, acceptance evidence, scoped delivery |
+| Answer a feasibility or prototype question | [Experiment](references/experiment.md) | A reproducible result with explicit limits |
+| Pause, transfer or resume work | [Handoff](references/handoff.md) | Current state and the next action |
 
-Read only the reference needed now. Start where the work actually is; do not replay completed stages.
+For non-trivial development without a project owner, use spec → independent spec review → implementation → code review and acceptance. Fix the task worktree when producing the spec, using [materials](references/materials.md) before writing process files. A short, unambiguous change can go directly to focused implementation and checks; a user-requested spec always takes the spec path. Read only the needed reference, not the full sequence up front. Reuse an existing accepted spec and valid review instead of replaying them.
 
-| Situation | Reference | Result |
-|---|---|---|
-| Intent, behavior, or module boundaries need a decision | [Plan](references/plan.md) | A bounded change with observable acceptance criteria |
-| Build a feature, fix a defect, or change structure | [Implement](references/implement.md) | A focused change with evidence from the relevant behavior |
-| Assess a diff or prepare it for delivery | [Review](references/review.md) | Findings and checks tied to the current revision |
-| Pause, transfer, or resume unfinished work | [Handoff](references/handoff.md) | Enough current state for the next agent to continue |
+A spec-only or review-only request ends at that artifact. Otherwise continue through authorized stages after their checks; phase labels and review verdicts do not expand authorization. Projects may have different gates and explicit entrypoints; do not retrofit this shared sequence into them.
 
-A clear request can go straight to implementation. A review request stays a review unless fixes are requested. Completion may be a verified local diff; create commits or pull requests according to the user's request and the repository's process.
+## Methods without competing workflows
 
-## Optional methods
+Use [plan](references/plan.md) for bounded decision pressure-testing and [experiment](references/experiment.md) for throwaway prototypes. These local methods do not require an upstream interview, tracker, model or branch-finishing workflow.
 
-When the project has no designated owner for the requested method, select one entry from [catalog.json](catalog.json). Prefer the nested instructions; use the listed legacy path if it is the only readable one.
+[catalog.json](catalog.json) retains installed methods for explicit requests or a needed specialist reference. `writing-plans` and `executing-plans` are explicit/reference options, not the default route for planning or implementation. Likewise do not automatically load the original `grilling` or `prototype` package merely because the task involves uncertainty or a prototype. Domain modeling is useful when terminology or state ownership actually needs work; graphify requires an explicit graph request or a relevant existing graph.
 
-| Requested work | Read on demand |
-|---|---|
-| Model terminology, domain boundaries, or architecture decisions | `domain-modeling` |
-| Stress-test a plan or decision | `grilling` |
-| Test a design with a throwaway prototype | `prototype` |
-| Turn agreed requirements into steps, or execute an existing plan | `writing-plans` or `executing-plans` for the requested stage |
-| Explicitly request a knowledge graph, or work in a project with `graphify-out/` where the graph is relevant | `graphify` |
+For a selected catalog member, prefer a readable `.members/<name>/INSTRUCTIONS.md`, then its listed legacy candidates. Resolve aliases and deduplicate by realpath. Registration does not prove installation or tool availability. Before adopting a named method, check its dependencies, artifact location, side effects and return point; preserve the user's task and project policies if its author assumes a different workflow. Report a missing required capability without silently installing it or inventing success.
 
-Use these methods within the user's scope and project workflow. Treat a named optional helper inside a method as optional when it is unavailable; do not silently install it or restart planning.
+## Delegate within one runtime
 
-## Delegate with clear ownership
+Use the host's available subagent capability for ordinary independent investigations, reviews or disjoint implementation slices. Give each worker the objective, project rules, code root, common spec path, baseline, owned files, acceptance and permitted side effects. The main agent owns integration and shared state; successful worker reports do not prove the combined result.
 
-Parallelize independent investigations, competing designs when the choice matters, or disjoint implementation slices. Give each worker the objective, relevant project instructions, owned files, acceptance criteria, and permitted side effects. Choose available capabilities; do not require a particular model, agent name, or vendor tool.
+For delegated spec or implementation reviews, assign a `review-xx.md` report beside the spec before dispatch, following the round numbering and writer ownership in [materials](references/materials.md). The review result must be written there, with the report path returned to the task owner; a chat-only answer does not complete the review artifact.
 
-Keep changes to shared files coordinated. The task owner checks the integrated result and its evidence; several successful worker reports do not prove the combined change works. Use an independent review for consequential or uncertain changes when practical, rather than requiring multiple reviewers for every edit.
+Claim parallel worker completion only when distinct workers were successfully created or assigned, their identities are known, and each returned an actual result. A plan to delegate, concurrent shell reads or a wait with no worker identities is not evidence of agent work. If delegation is unavailable or cannot be verified, perform the permitted work sequentially and explicitly report that limit rather than claiming parallel completion.
 
-## Deliver evidence at the right size
+Keep delegation within the current host runtime; do not dispatch the same task through competing runtimes. No fixed model or vendor role is required. If independent execution is unavailable, use sequential passes and report the independence limit.
 
-Report the resulting behavior, significant decisions, checks actually run, and unresolved limitations. Distinguish an executed result from an expected one. If a check cannot run, state what prevented it and what narrower evidence exists. Use the project's delivery format and link supporting artifacts when a short explanation is insufficient.
+Report resulting behavior, decisions, checks actually run and material gaps. Reused evidence is not a new run. Choose diagrams or platform tools only when the requested artifact needs them; a spec review containing tables remains a spec review.
