@@ -20,8 +20,8 @@
         "~/.agents/skills/grilling/SKILL.md",
         "~/.codex/skills/grilling/SKILL.md"
       ],
-      "role": "on-demand",
-      "discovery": "router-only"
+      "role": "explicit-or-reference",
+      "discovery": "explicit-or-reference"
     },
     {
       "name": "prototype",
@@ -30,8 +30,8 @@
         "~/.agents/skills/prototype/SKILL.md",
         "~/.codex/skills/prototype/SKILL.md"
       ],
-      "role": "on-demand",
-      "discovery": "router-only"
+      "role": "explicit-or-reference",
+      "discovery": "explicit-or-reference"
     },
     {
       "name": "writing-plans",
@@ -40,8 +40,8 @@
         "~/.agents/skills/writing-plans/SKILL.md",
         "~/.codex/skills/writing-plans/SKILL.md"
       ],
-      "role": "on-demand",
-      "discovery": "router-only"
+      "role": "explicit-or-reference",
+      "discovery": "explicit-or-reference"
     },
     {
       "name": "executing-plans",
@@ -50,8 +50,8 @@
         "~/.agents/skills/executing-plans/SKILL.md",
         "~/.codex/skills/executing-plans/SKILL.md"
       ],
-      "role": "on-demand",
-      "discovery": "router-only"
+      "role": "explicit-or-reference",
+      "discovery": "explicit-or-reference"
     },
     {
       "name": "graphify",

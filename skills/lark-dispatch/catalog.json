@@ -268,18 +268,6 @@
       }
     },
     {
-      "name": "lark-pretty-doc",
-      "paths": [
-        "~/.agents/skills/lark-dispatch/.members/lark-pretty-doc/INSTRUCTIONS.md",
-        "~/.agents/skills/lark-pretty-doc/SKILL.md",
-        "~/.codex/skills/lark-pretty-doc/SKILL.md"
-      ],
-      "role": "on-demand",
-      "discovery": "router-only",
-      "source": null,
-      "source_status": "not-verified-by-this-catalog"
-    },
-    {
       "name": "lark-shared",
       "paths": [
         "~/.agents/skills/lark-dispatch/.members/lark-shared/INSTRUCTIONS.md",

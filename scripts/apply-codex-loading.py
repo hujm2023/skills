@@ -24,7 +24,7 @@ ROUTERS = ('go-code-governance', 'lark-dispatch', 'arkcli-dispatch',
            'writing-dispatch', 'diagram-dispatch')
 OPTIONAL_ROUTERS = ('hjm-dev-workflow', 'argos', 'bytedcli')
 VISIBLE = {'show-me', 'design-lark-chart', 'feishu-whiteboard-pro',
-           'hjm-dev-workflow', 'kami', *ROUTERS}
+           'hjm-feishu-board', 'hjm-dev-workflow', 'kami', *ROUTERS}
 TABLE = re.compile(r'(?m)^[ \t]*(\[\[?[^\r\n]+?\]\]?)[ \t]*(?:#[^\r\n]*)?$')
 PATH_LINE = re.compile(r'(?m)^[ \t]*path[ \t]*=[ \t]*("(?:[^"\\\r\n]|\\.)*"|\'[^\'\r\n]*\')[ \t]*(?:#[^\r\n]*)?$')
 ENABLED = re.compile(r'(?m)^([ \t]*enabled[ \t]*=[ \t]*)(true|false)([ \t]*(?:#[^\r\n]*)?)$')

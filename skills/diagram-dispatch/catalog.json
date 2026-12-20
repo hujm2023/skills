@@ -71,6 +71,39 @@
       "discovery": "independent",
       "source": null,
       "source_status": "not-verified-by-this-catalog"
+    },
+    {
+      "name": "hjm-feishu-board",
+      "paths": [
+        "~/.agents/skills/hjm-feishu-board/SKILL.md",
+        "~/.codex/skills/hjm-feishu-board/SKILL.md"
+      ],
+      "role": "platform-specialist",
+      "discovery": "independent",
+      "source": {
+        "kind": "self-maintained",
+        "evidence": "maintained in this repository under skills/hjm-feishu-board"
+      }
+    },
+    {
+      "name": "moonshine",
+      "paths": [
+        "~/.agents/skills/diagram-dispatch/.members/moonshine/INSTRUCTIONS.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": null,
+      "source_status": "not-verified-by-this-catalog"
+    },
+    {
+      "name": "visual-explainer",
+      "paths": [
+        "~/.agents/skills/diagram-dispatch/.members/visual-explainer/INSTRUCTIONS.md"
+      ],
+      "role": "on-demand",
+      "discovery": "router-only",
+      "source": null,
+      "source_status": "not-verified-by-this-catalog"
     }
   ],
   "unavailable_routes": [

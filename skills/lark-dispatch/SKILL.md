@@ -20,9 +20,8 @@ description: 处理明确的飞书/Lark资源链接、内容与协作工作流�
 | 多维表格/BaseApp | `lark-base` |
 | 原生Markdown内容与版本；原生幻灯片 | `lark-markdown`；`lark-slides` |
 | 已有画板读取、导出、编辑 | `lark-whiteboard` |
-| 文档排版或美观写作 | `lark-pretty-doc`，可选扩展；实际文档读写仍按lark-doc |
 
-按名字找表格先定位资源，再按真实类型选sheets/base。新建图形优先用户/项目指定的已安装飞书绘图技能，本入口不取代专用图形设计。
+按名字找表格先定位资源，再按真实类型选sheets/base。文档正文的结构、表达与文风由项目文档 owner 或 `writing-dispatch` 负责，`lark-doc` 仅承担飞书平台读写、格式转换与资源落地，不取代正文写作。新建图形优先用户/项目指定的已安装飞书绘图技能，本入口不取代专用图形设计。
 
 | 协作或工具目标 | 子技能 |
 | --- | --- |

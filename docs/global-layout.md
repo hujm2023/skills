@@ -5,10 +5,12 @@
 | 入口 | 用途 | 依赖管理 |
 | --- | --- | --- |
 | `go-code-governance` | 按Go变更主题选择CC规则 | CC Go套件维持原插件或安装器来源 |
-| `lark-dispatch` | 区分飞书正文、资源和协作操作 | 官方Lark技能维持供应商来源；排版扩展单独维护 |
+| `lark-dispatch` | 区分飞书正文、资源和协作操作 | 官方Lark技能维持供应商来源 |
 | `arkcli-dispatch` | 区分BytePlus资源、推理、费用和本机CLI管理 | 官方技能及版本由ArkCLI安装器维护 |
 | `writing-dispatch` | 中文技术文档缺省写作及按需专项能力 | 默认owner是hjm-doc-writing；craft只作显式/参考 |
 | `diagram-dispatch` | 简图、C4、Mermaid及可用的平台绘图 | show-me独立可见；平台专用技能保留独立入口 |
+
+独立自管技能（`hjm-dev-workflow`、`go-deslop`、`worktree-maintenance`、`hjm-feishu-board`）作为独立入口直接分发，不隐藏在分发入口之后。
 
 每个入口目录内的 `catalog.json` 是可机读的精确成员清单。它声明候选路径、用途、发现建议和已核验的来源，不记录某台机器的固定可用性。客户端配置生成器可读取该清单；**清单本身不会安装、启停或隐藏任何技能**。
 
